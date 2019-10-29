@@ -27,3 +27,10 @@
 | `body`      | string    | not null              |
 | `topic_id`  | integer   | not null              |
 | `user_id`   | integer   | not null              |
+
+# Topic
+
+| Column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `title`     | string    | not null              |
