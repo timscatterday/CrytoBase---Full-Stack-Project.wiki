@@ -37,7 +37,7 @@
 | `topic_id`  | integer   | not null              |
 | `user_id`   | integer   | not null              |
 
-# Topic
+# Topics
 
 | Column Name | data type | details               |
 |-------------|-----------|-----------------------|
