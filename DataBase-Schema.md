@@ -9,3 +9,12 @@
 | `session token`   | string    | not null, indexed unique |
 | `created at`      | datetime  | not null                 |
 | `updated at`      | datetime  | not null                 |
+
+# Answers
+
+| Column Name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `answer`      | string    | not null              |
+| `question_id` | integer   | not null              |
+| `user_id`     | integer   | not null              |
