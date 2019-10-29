@@ -15,7 +15,7 @@
 | Column Name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `answer`      | string    | not null              |
+| `body`        | string    | not null              |
 | `question_id` | integer   | not null              |
 | `user_id`     | integer   | not null              |
 
