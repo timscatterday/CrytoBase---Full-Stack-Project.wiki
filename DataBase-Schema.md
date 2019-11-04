@@ -10,3 +10,11 @@
 | `created at`      | datetime  | not null                 |
 | `updated at`      | datetime  | not null                 |
 
+#Wallet
+
+| Column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| `asset`     | integer   | not null, primary key |
+| `amount`    | string    | not null              |
+| `user_id`   | integer   | not null              |
+
