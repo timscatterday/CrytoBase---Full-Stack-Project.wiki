@@ -24,7 +24,8 @@
 | Column Name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `name`      | integer   | not null              |
+| `name`      | string    | not null              |
+| `symbol`    | string    | not null              |
 | `price`     | integer   | not null              |
 
 # Watchlist
