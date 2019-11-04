@@ -18,3 +18,10 @@
 | `amount`    | integer   | not null              |
 | `user_id`   | integer   | not null              |
 
+# Watchlist
+
+| Column Name | data type | details  |
+|-------------|-----------|----------|
+| `user_id`   | integer   | not null |
+| `asset_id`  | integer   | not null |
+
