@@ -14,7 +14,7 @@
 
 | Column Name | data type | details               |
 |-------------|-----------|-----------------------|
-| `asset`     | integer   | not null, primary key |
-| `amount`    | string    | not null              |
+| `asset`     | string    | not null, primary key |
+| `amount`    | integer   | not null              |
 | `user_id`   | integer   | not null              |
 
