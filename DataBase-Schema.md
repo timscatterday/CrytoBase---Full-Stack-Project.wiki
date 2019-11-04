@@ -35,3 +35,6 @@
 | `user_id`   | integer   | not null |
 | `asset_id`  | integer   | not null |
 
+`user_id` represents user
+`asset_id` represent Cryptocurrency asset
+
