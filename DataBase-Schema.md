@@ -19,7 +19,7 @@
 | `user_id`   | integer   | not null              |
 
 
-# Assets
+# Crypto Assets
 
 | Column Name | data type | details               |
 |-------------|-----------|-----------------------|
