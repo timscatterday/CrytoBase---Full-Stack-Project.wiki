@@ -1,9 +1,9 @@
 * /
 Displays all cryptocurrencies
 
-* /login 
+* / login 
 SessionForm
 
-* /signup
+* / signup
 SessionForm
 
