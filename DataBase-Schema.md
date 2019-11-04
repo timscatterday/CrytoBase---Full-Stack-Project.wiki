@@ -10,7 +10,7 @@
 | `created at`      | datetime  | not null                 |
 | `updated at`      | datetime  | not null                 |
 
-#Wallet
+# Wallet
 
 | Column Name | data type | details               |
 |-------------|-----------|-----------------------|
