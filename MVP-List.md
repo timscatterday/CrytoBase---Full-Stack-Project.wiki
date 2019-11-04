@@ -1,6 +1,6 @@
 1. New Account Creation, User Sign Up, User Sign In, Demo Login
 
-2. Dashboard + Portfolio
+2. Dashboard + Wallet
 
 3. Individual Cryptocurrency information/detail
 
