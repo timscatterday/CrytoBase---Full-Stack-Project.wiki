@@ -1,7 +1,7 @@
 Tim Scatterday Full Stack Project
 
 
-# Quora Design Documents
+# CryptoBase
 
 <a href="https://github.com/timscatterday/Full-Stack-Project/wiki/DataBase-Schema">DataBase Schema </a>
 
