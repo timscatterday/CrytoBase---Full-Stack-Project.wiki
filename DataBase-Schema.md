@@ -18,6 +18,15 @@
 | `amount`    | integer   | not null              |
 | `user_id`   | integer   | not null              |
 
+
+# Assets
+
+| Column Name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `name`      | integer   | not null              |
+| `price`     | integer   | not null              |
+
 # Watchlist
 
 | Column Name | data type | details  |
