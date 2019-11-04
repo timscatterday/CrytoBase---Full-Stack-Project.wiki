@@ -2,7 +2,7 @@
 
 2. Dashboard that retrieves real time Cryptocurrency prices
 
-3. Users each have an individual cryptocurrency wallet
+3. Users each have an individual Cryptocurrency wallet
 
 4. Users will be able to trade (buy and sell) cryptocurrency assets at real time prices
 
