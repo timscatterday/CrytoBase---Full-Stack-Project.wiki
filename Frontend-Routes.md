@@ -21,6 +21,7 @@ Routes to be rendered between the `Navigation Bar` and the `Footer`:
 * `/login` <br/>
  * Displays Session Form 
 
-`/signup` <br/>
+* `/signup` <br/>
+ * Displays Session Form
 
 
