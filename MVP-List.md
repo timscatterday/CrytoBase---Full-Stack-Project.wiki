@@ -12,4 +12,5 @@
 ## Users will be able to trade (buy and sell) cryptocurrency assets at real time prices <br/> 
 
 ## Users will be able to search individual cryptocurrency prices <br/>
+* Each cryptocurrency asset will have an individual profile 
 
