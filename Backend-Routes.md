@@ -1,5 +1,6 @@
-# `HTML`
+## `HTML`
 ***
+
 
 
 GET /StaticPagesController#root => displays homepage
