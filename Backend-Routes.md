@@ -1,4 +1,4 @@
-HTML
+`HTML`
 
 Get /StaticPagesController#root => displays homepage
 
