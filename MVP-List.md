@@ -21,3 +21,4 @@ CryptoBase, a Coinbase clone, is a cryptocurrency trading platform that allows u
 ## 6. Users will be able to search individual cryptocurrency prices <br/>
 * Each cryptocurrency asset will have an individual profile with detailed information on that cryptocurrency
 
+## 7. Production README <br/>
