@@ -1,8 +1,6 @@
 ## `HTML`
 ***
 
-
-
 GET /StaticPagesController#root => displays homepage
 
 Users
