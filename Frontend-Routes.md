@@ -10,10 +10,10 @@ The Components are organized as follows:
 Routes to be rendered between the `Navigation Bar` and the `Footer`:
 
 `/home` <br/>
-Displays cryptocurrencies the user is following
+Displays cryptocurrencies the user is following, with their current price and trend
 
 `/prices` <br/>
-Displays all cryptocurrencies and their current prices
+Displays all cryptocurrencies, their current prices, and their historical trend
 
 `/portfolio` <br/>
 Displays users portfolio value and value of each cryptocurrency in the users wallet
