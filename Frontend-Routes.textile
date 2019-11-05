@@ -1,4 +1,4 @@
-* /home
+`/home`
 Displays cryptocurrencies the user is following
 
 * /prices
