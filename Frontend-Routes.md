@@ -2,9 +2,11 @@ The Components are organized as follows:
 
 * Root
   * App
-    * NavBar
+    * Navigation Bar (top of page)
     * (main component goes here)
-    * Footer
+    * Footer (bottom of page)
+
+Routes to be rendered between the navigation bar and the footer
 
 `/home` <br/>
 Displays cryptocurrencies the user is following
