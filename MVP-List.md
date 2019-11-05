@@ -3,11 +3,11 @@
 * Users can login <br/>
 * Users can logout <br/>
  
-## Dashboard that retrieves real time Cryptocurrency prices <br/> 
+## Dashboard that retrieves real time cryptocurrency prices <br/> 
 * Dashboard will display the top 10 cryptocurrency assets <br/>
 **Bonus:** User's portfolio of cryptocurrency assets are displayed <br/>
 
-## Users each have an individual Cryptocurrency wallet <br/>
+## Users each have an individual cryptocurrency wallet <br/>
 * Each user will have an individual wallet that contains the total total portfolio value and holdings
 
 ## Users will be able to trade (buy and sell) cryptocurrency assets at real time prices <br/> 
