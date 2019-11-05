@@ -1,6 +1,3 @@
-Tim Scatterday Full Stack Project
-
-
 # CryptoBase Full Stack Project
 
 <a href="https://github.com/timscatterday/Full-Stack-Project/wiki/DataBase-Schema">DataBase Schema </a>
