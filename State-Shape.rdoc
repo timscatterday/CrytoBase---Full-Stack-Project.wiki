@@ -47,6 +47,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    session: []
   },
   session: { currentUserId: 1 }
 }
