@@ -6,7 +6,8 @@ The Components are organized as follows:
     * (main component goes here)
     * Footer (bottom of page)
 
-Routes to be rendered between the navigation bar and the footer
+
+Routes to be rendered between the navigation bar and the footer:
 
 `/home` <br/>
 Displays cryptocurrencies the user is following
