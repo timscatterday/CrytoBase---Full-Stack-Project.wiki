@@ -2,21 +2,24 @@
 GET /StaticPagesController#root => displays homepage
 ***
 
+## API Endpoints
 
-Users
+### `Users`
 
 GET /api/users => retrieves information on current user
 POST /api/users => sign up
 
-Session
+### `Session`
 
 POST api/session => Log In 
 DELETE api/session => Log Out
 
-Cryptocurrency
+### `Cryptocurrency`
 
 GET api/cryptocurrency => returns relevant cryptocurrencies (index)
 GET api/cryptocurrency/:id => returns relevant cryptocurrency (show)
+
+***
 
 
 
