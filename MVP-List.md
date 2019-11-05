@@ -1,3 +1,6 @@
+CryptoBase, a Coinbase clone, is a cryptocurrency trading platform that allows users to trade and follow cryptocurrencies.
+
+
 ## New Account Creation, User Sign Up, User Sign In, Demo Login <br/> 
 * Users can sign up <br/>
 * Users can login <br/>
