@@ -1,6 +1,8 @@
-`HTML`
+# `HTML`
+***
 
-Get /StaticPagesController#root => displays homepage
+
+GET /StaticPagesController#root => displays homepage
 
 Users
 
