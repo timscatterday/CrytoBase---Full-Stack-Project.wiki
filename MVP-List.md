@@ -13,7 +13,7 @@ CryptoBase, a Coinbase clone, is a cryptocurrency trading platform that allows u
 **Bonus:** User's portfolio of cryptocurrency assets are displayed <br/>
 
 ## 4. Users each have an individual cryptocurrency wallet <br/>
-* Each user will have an individual wallet that contains their total total portfolio value and holdings
+* Each user will have an individual wallet that contains their total total portfolio value and outlines individual holdings
 
 ## 5. Users will be able to trade (buy and sell) cryptocurrency assets at real time prices <br/> 
 * Users can buy and sell cryptocurrency assets at current market prices
