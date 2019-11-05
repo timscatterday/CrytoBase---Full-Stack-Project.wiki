@@ -1,10 +1,10 @@
 ## New Account Creation, User Sign Up, User Sign In, Demo Login <br/> 
-** Users can sign up <br/>
-** Users can login <br/>
-** Users can logout <br/>
+* Users can sign up <br/>
+* Users can login <br/>
+* Users can logout <br/>
  
 ## Dashboard that retrieves real time Cryptocurrency prices <br/> 
-** Dashboard will display the top 10 cryptocurrency assets <br/>
+* Dashboard will display the top 10 cryptocurrency assets <br/>
 **Bonus:** User's portfolio of cryptocurrency assets are displayed <br/>
 
 ## Users each have an individual Cryptocurrency wallet <br/>
