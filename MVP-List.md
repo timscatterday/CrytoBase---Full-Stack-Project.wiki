@@ -1,15 +1,15 @@
-## New Account Creation, User Sign Up, User Sign In, Demo Login </br> 
-** Users can sign up . 
-** Users can login . 
-** Users can logout . 
+## New Account Creation, User Sign Up, User Sign In, Demo Login <br/> 
+** Users can sign up <br/>
+** Users can login <br/>
+** Users can logout <br/>
  
-## Dashboard that retrieves real time Cryptocurrency prices . 
-** Dashboard will display the top 10 cryptocurrency assets .  
-**Bonus:** User's portfolio of cryptocurrency assets are displayed . 
+## Dashboard that retrieves real time Cryptocurrency prices <br/> 
+** Dashboard will display the top 10 cryptocurrency assets <br/>
+**Bonus:** User's portfolio of cryptocurrency assets are displayed <br/>
 
-## Users each have an individual Cryptocurrency wallet . 
+## Users each have an individual Cryptocurrency wallet <br/>
 
-## Users will be able to trade (buy and sell) cryptocurrency assets at real time prices . 
+## Users will be able to trade (buy and sell) cryptocurrency assets at real time prices <br/> 
 
-## Users will be able to search individual cryptocurrency prices . 
+## Users will be able to search individual cryptocurrency prices <br/>
 
