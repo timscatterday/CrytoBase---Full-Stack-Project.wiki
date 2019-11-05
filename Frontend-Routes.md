@@ -1,10 +1,10 @@
 The Components are organized as follows:
 
-* Root
-  * App
-    * Navigation Bar (top of page)
+* `Root`
+  * `App`
+    * `Navigation Bar` (top of page)
     * (main component goes here)
-    * Footer (bottom of page)
+    * `Footer` (bottom of page)
 
 
 Routes to be rendered between the `Navigation Bar` and the `Footer`:
