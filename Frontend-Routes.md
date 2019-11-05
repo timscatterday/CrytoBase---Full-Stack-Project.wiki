@@ -1,7 +1,5 @@
 The Components are organized as follows:
 
-Our components are organized as follows:
-
 * Root
   * App
     * NavBar
