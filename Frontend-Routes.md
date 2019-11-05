@@ -1,14 +1,14 @@
-`/home`
+`/home` <br/>
 Displays cryptocurrencies the user is following
 
-`/prices`
+`/prices` <br/>
 Displays all cryptocurrencies and their current prices
 
-`/portfolio`
+`/portfolio` <br/>
 Displays users portfolio value and value of each cryptocurrency in the users wallet
 
-* /login
+`/login` <br/>
 
-* /signup
+`/signup` <br/>
 
 
