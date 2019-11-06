@@ -1,4 +1,4 @@
-Welcome to CyrptoBase!
+Welcome to CryptoBase!
 
 
 # CryptoBase Full Stack Project
