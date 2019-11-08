@@ -20,11 +20,11 @@
     users: {
       1: {
         id: 1,
-        username: "timscatterday",      
+        email: "timscatterday",      
       },
       2: {
         id: 2,
-        username: "crypto_legend",
+        email: "crypto_legend",
       },
     },
     WatchList: {
