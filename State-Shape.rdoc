@@ -2,19 +2,16 @@
   entities: {
     assets: {
       1: {
-         name = 'Bitcoin'
          symbol = 'BTC'
-         price = '23.50'
+         prices = '23.50'
       },
       2: {
-         name = 'Ethereum'
          symbol = 'ETH'
-         price = '23.50'
+         prices = '23.50'
       },
       3: {
-         name = 'XRP'
          symbol = 'XRP'
-         price = '23.50'
+         prices = '23.50'
       }
     },
     users: {
