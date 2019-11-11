@@ -9,6 +9,9 @@ The Components are organized as follows:
 
 Routes to be rendered between the `Navigation Bar` and the `Footer`:
 
+* `/` <br/>
+ * Displays homepage and cryptocurrencies the user watches
+
 * `/home` <br/>
  * Displays cryptocurrencies the user is following, with their current price and trend
 
