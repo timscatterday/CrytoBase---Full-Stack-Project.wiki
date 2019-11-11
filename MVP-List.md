@@ -9,7 +9,7 @@ CryptoBase, a Coinbase clone, is a cryptocurrency trading platform that allows u
 * Users can logout <br/>
  
 ## 3. Dashboard that retrieves real time cryptocurrency prices (2 Days) <br/> 
-* Dashboard will display the top 10 cryptocurrency assets <br/>
+* Dashboard will display the top 5 cryptocurrency assets <br/>
 **Bonus:** User's portfolio of cryptocurrency assets are displayed <br/>
 
 ## 4. Users each have an individual cryptocurrency wallet (2 Days) <br/>
