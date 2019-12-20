@@ -14,10 +14,10 @@
 `POST api/session` => Log In <br/>
 `DELETE api/session` => Log Out
 
-### `Cryptocurrency`
+### `Transactions`
 
-`GET api/cryptocurrency` => returns relevant cryptocurrencies (index)<br/>
-`GET api/cryptocurrency/:id`=> returns relevant cryptocurrency (show)
+`GET api/transactions` => returns all transactions (index)<br/>
+`GET /api/transactions/by_user_id/:user_id`=> returns transactions for specific user (show)
 
 ***
 
